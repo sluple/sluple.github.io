@@ -173,6 +173,8 @@ ul, ol { list-style: none; }
 .cert__name { font-weight: 600; }
 .cert__org { margin-left: auto; color: var(--muted); font-size: .82rem; }
 .seminars { grid-template-columns: 1fr; }
+.certs li[hidden] { display: none; }
+.more-btn { margin-top: 14px; cursor: pointer; background: none; color: var(--text); font-family: inherit; }
 @media (max-width: 800px) { .certs { grid-template-columns: 1fr; } }
 
 /* ========== Contact / Footer ========== */
