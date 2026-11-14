@@ -96,7 +96,7 @@
           <article class="card">
             <h3>AI &amp; API</h3>
             <ul class="tags">
-              <li>Claude API</li><li>OpenAI API</li><li>OpenDART</li>
+              <li>Claude API</li><li>Gemini API</li><li>OpenDART</li>
             </ul>
           </article>
           <article class="card">
@@ -122,14 +122,24 @@
         <div class="grid grid--2">
 
           <!-- 프로젝트 카드: 복사해서 추가하세요 -->
-          <article class="card project">
+          <article class="card project project--featured">
             <div class="project__thumb">THUMBNAIL</div>
             <div class="project__body">
-              <span class="project__badge">2026 AI 활용 세무·회계 창업경진대회 대상</span>
+              <span class="project__badge">2026 AI 활용 세무·회계 문제해결형 창업경진대회 대상</span>
               <h3>메디게이지 (MediGauge)</h3>
-              <p>생성형 AI 기반 병원 재무진단 및 상급종합병원 전환 컨설팅 플랫폼. 병원의 재무 상태를 진단하고 상급종합병원으로 전환하기 위한 격차를 분석합니다. (개인 프로젝트)</p>
+              <p>생성형 AI 기반 병원 재무진단 및 상급종합병원 전환 컨설팅 플랫폼 · 개인 프로젝트</p>
+              <dl class="project__facts">
+                <dt>문제</dt>
+                <dd>병원이 상급종합병원으로 승격·유지되려면 재무 건전성이 중요하지만, 내 병원이 어떤 지표에서 얼마나 부족한지 객관적으로 진단하기 어렵습니다.</dd>
+                <dt>해결</dt>
+                <dd>의료기관 회계정보 공시시스템(HASPA)의 재무제표를 수집해 재무비율 13개와 전년·2년 전 대비 변화량을 계산합니다. 현재값을 ① 상급종합병원 중앙값 ② 승격 병원의 1년 전 값 ③ 탈락 병원의 1년 전 값(보건복지부 1~5기 지정 이력 기반) 세 기준과 비교해 위험·주의·안전 등급을 매깁니다. 이 통계 결과를 생성형 AI에 전달해 원인 해석과 개선 방향 리포트를 만들고, 후속 질문과 엑셀 내보내기도 지원합니다.</dd>
+                <dt>핵심 설계</dt>
+                <dd>별도 ML 모델을 학습시키지 않고 회계 지식 기반의 통계 비교로 수치를 계산하며, AI는 해석만 맡도록 역할을 분리했습니다.</dd>
+                <dt>성과</dt>
+                <dd>2026 AI 활용 세무·회계 문제해결형 창업경진대회 대상</dd>
+              </dl>
               <ul class="tags">
-                <li>Python</li><li>생성형 AI</li><li>재무진단</li>
+                <li>Python</li><li>Flask</li><li>pandas</li><li>Gemini API</li><li>BeautifulSoup</li><li>Railway</li>
               </ul>
               <div class="project__links">
                 <span class="project__note">비공개 저장소</span>
@@ -141,7 +151,13 @@
             <div class="project__thumb">THUMBNAIL</div>
             <div class="project__body">
               <h3>CostPilot</h3>
-              <p>소상공인을 위한 AI 관리회계 서비스. 거래내역을 올리면 AI가 분류하고, 이번 달 이익·지출 구성·손익분기점·세무 리스크를 쉬운 말로 보여줍니다. (개인 프로젝트)</p>
+              <p>소상공인을 위한 AI 관리회계 서비스 · 개인 프로젝트</p>
+              <dl class="project__facts">
+                <dt>해결</dt>
+                <dd>거래내역을 올리면 AI가 항목을 분류하고, 이번 달 이익·지출 구성·손익분기점·세무 리스크를 쉬운 말로 보여줍니다.</dd>
+                <dt>핵심 설계</dt>
+                <dd>모든 테이블에 행 단위 보안(RLS)을 적용하고, AI 호출은 프런트엔드가 아닌 서버 함수(Edge Function)에서만 처리해 키 노출을 막았습니다.</dd>
+              </dl>
               <ul class="tags">
                 <li>React</li><li>TypeScript</li><li>Supabase</li><li>Claude API</li><li>Railway</li>
               </ul>
@@ -155,9 +171,15 @@
             <div class="project__thumb">THUMBNAIL</div>
             <div class="project__body">
               <h3>AI 탄소배출량(Scope 3) 추정기</h3>
-              <p>매출액·매출원가만으로 기업의 온실가스 배출량을 추정합니다. K-ETS 공시 데이터와 DART 재무데이터로 모델을 학습하고, 숫자는 코드가 계산하고 Claude는 해석만 맡도록 설계했습니다. (개인 프로젝트)</p>
+              <p>재무데이터만으로 기업의 온실가스 배출량을 추정하는 도구 · 개인 프로젝트</p>
+              <dl class="project__facts">
+                <dt>문제</dt>
+                <dd>공급망 전체 배출량인 Scope 3는 전체의 70~90%를 차지하지만 측정이 어려워 대부분의 기업이 공시하지 않습니다.</dd>
+                <dt>해결</dt>
+                <dd>배출권거래제(K-ETS) 공시 데이터와 DART 재무데이터를 기업명 정규화로 매칭해 약 600여 개 기업으로 모델을 학습했습니다. 회귀모델과 업종평균(EEIO 방식)을 함께 계산해 교차 검증하고, 숫자는 코드가 계산하고 AI는 해석만 맡도록 했습니다.</dd>
+              </dl>
               <ul class="tags">
-                <li>Python</li><li>RandomForest</li><li>OpenDART</li><li>Streamlit</li><li>Claude API</li>
+                <li>Python</li><li>scikit-learn</li><li>OpenDART</li><li>Streamlit</li><li>Claude API</li>
               </ul>
               <div class="project__links">
                 <a href="https://github.com/sluple/carbon-scope3-estimator" target="_blank" rel="noopener">GitHub ↗</a>
@@ -169,7 +191,11 @@
             <div class="project__thumb">THUMBNAIL</div>
             <div class="project__body">
               <h3>학생회 회계 시스템 (kernel-erp)</h3>
-              <p>학생회 회계를 관리하는 웹 시스템. 대시보드, 지출 입력, 거래 내역, 엑셀 업로드 파싱, 건의 게시판을 기획부터 개발까지 혼자 구현했습니다. (개인 프로젝트)</p>
+              <p>학생회 회계를 관리하는 웹 시스템 · 개인 프로젝트</p>
+              <dl class="project__facts">
+                <dt>해결</dt>
+                <dd>대시보드, 지출 입력, 거래 내역, 엑셀 업로드 파싱, 건의 게시판을 기획부터 개발까지 혼자 구현했습니다.</dd>
+              </dl>
               <ul class="tags">
                 <li>React</li><li>TypeScript</li><li>Vite</li><li>Supabase</li>
               </ul>
