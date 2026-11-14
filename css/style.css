@@ -91,7 +91,7 @@ ul, ol { list-style: none; }
   border: 1px dashed var(--border); display: grid; place-items: center;
   color: var(--muted); font-size: .85rem; overflow: hidden;
 }
-.about__photo img { width: 100%; height: 100%; object-fit: cover; }
+.about__photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; }
 .about__text p { margin-bottom: 14px; }
 .facts { margin-top: 22px; display: grid; gap: 6px; }
 .facts strong { display: inline-block; min-width: 84px; color: var(--accent); }
@@ -152,6 +152,7 @@ ul, ol { list-style: none; }
 .cert__date { color: var(--accent); font-weight: 700; font-size: .88rem; min-width: 56px; }
 .cert__name { font-weight: 600; }
 .cert__org { margin-left: auto; color: var(--muted); font-size: .82rem; }
+.seminars { grid-template-columns: 1fr; }
 @media (max-width: 800px) { .certs { grid-template-columns: 1fr; } }
 
 /* ========== Contact / Footer ========== */
