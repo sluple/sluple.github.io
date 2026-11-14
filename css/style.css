@@ -84,6 +84,14 @@ ul, ol { list-style: none; }
 .hero__desc { margin: 22px 0 34px; color: var(--muted); font-size: 1.1rem; }
 .hero__cta { display: flex; gap: 12px; flex-wrap: wrap; }
 
+.stats {
+  display: flex; flex-wrap: wrap; gap: 14px 44px; margin-top: 56px;
+  padding-top: 28px; border-top: 1px solid var(--border);
+}
+.stats li { display: flex; flex-direction: column; }
+.stats strong { font-size: 2rem; font-weight: 800; line-height: 1.1; }
+.stats span { color: var(--muted); font-size: .88rem; }
+
 /* ========== About ========== */
 .about { display: grid; grid-template-columns: 240px 1fr; gap: 48px; align-items: start; }
 .about__photo {
