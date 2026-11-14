@@ -142,6 +142,18 @@ ul, ol { list-style: none; }
 .award p { color: var(--muted); font-size: .92rem; }
 @media (max-width: 800px) { .award { grid-template-columns: 1fr; gap: 6px; } }
 
+/* ========== Certs ========== */
+.certs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 20px; }
+.certs li {
+  display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap;
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 10px; padding: 12px 18px;
+}
+.cert__date { color: var(--accent); font-weight: 700; font-size: .88rem; min-width: 56px; }
+.cert__name { font-weight: 600; }
+.cert__org { margin-left: auto; color: var(--muted); font-size: .82rem; }
+@media (max-width: 800px) { .certs { grid-template-columns: 1fr; } }
+
 /* ========== Contact / Footer ========== */
 .contact p { color: var(--muted); margin-bottom: 24px; }
 .contact__links { display: flex; gap: 12px; flex-wrap: wrap; }
