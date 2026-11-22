@@ -168,6 +168,18 @@ ul, ol { list-style: none; }
 .award p { color: var(--muted); font-size: .92rem; }
 @media (max-width: 800px) { .award { grid-template-columns: 1fr; gap: 6px; } }
 
+.press { display: grid; gap: 14px; }
+.press__item {
+  display: grid; grid-template-columns: 110px 1fr; gap: 20px; align-items: baseline;
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 22px 26px; transition: border-color .15s, transform .15s;
+}
+.press__item:hover { border-color: var(--accent); transform: translateY(-2px); }
+.press__date { color: var(--accent); font-weight: 700; font-size: .9rem; }
+.press__body strong { display: block; font-size: 1.02rem; margin-bottom: 2px; }
+.press__src { color: var(--muted); font-size: .88rem; }
+@media (max-width: 800px) { .press__item { grid-template-columns: 1fr; gap: 4px; } }
+
 /* ========== Certs ========== */
 .certs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 20px; }
 .certs li {
