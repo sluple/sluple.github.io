@@ -135,6 +135,11 @@ ul, ol { list-style: none; }
 .project__note { color: var(--muted); font-weight: 500; }
 .project__links { margin-top: 16px; display: flex; gap: 16px; font-weight: 600; font-size: .9rem; color: var(--accent); }
 
+.subtitle { font-size: 1.25rem; font-weight: 800; margin: 64px 0 20px; }
+.project--ongoing:hover { transform: none; }
+.project__badge--ongoing { background: var(--bg-alt); color: var(--accent); border: 1px solid var(--border); }
+.project--ongoing h3 { font-size: 1rem; line-height: 1.5; margin-bottom: 14px; }
+
 /* ========== Timeline ========== */
 .timeline { border-left: 2px solid var(--border); padding-left: 28px; display: grid; gap: 32px; }
 .timeline li { position: relative; }
